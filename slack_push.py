@@ -3,7 +3,7 @@
 Slack Deals Digest  v2  —  Make.com webhook edition
 =====================================================
 Generates HTML deal cards from deals_bank.db and posts them
-to #seeitkeepit-deals via Make.com webhook in batches.
+to #client-deals via Make.com webhook in batches.
 
 Setup:
   Add to .env:
