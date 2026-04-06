@@ -488,7 +488,7 @@ def run_all(args) -> None:
         except Exception as e:
             print(f"  [ERROR] Slack push failed: {e}")
 
-    # ── Social videos (Reel + Story) → #seeitkeepit-social ───────────────────
+    # ── Social videos (Reel + Story) → #client-social ───────────────────
     if not args.no_push and not args.scraper:
         print("\n  Starting Social Push (Reel + Story videos)...")
         try:
