@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Seeitkeepit — Branded Social Image + Video Generator + Slack Pusher
+client — Branded Social Image + Video Generator + Slack Pusher
 =====================================================================
 Formats produced per deal:
   Images -> Reel (1080x1920)  |  Story (1080x1920)
@@ -10,7 +10,7 @@ Saturday run:
   Picks 35 best deals from the bank (fresh after scraper run),
   mixed across categories, assigns Sat–Fri x 5 time slots,
   generates + posts Reel image, Story image, Reel video, Story video
-  for each deal to #seeitkeepit-social with scheduled date/time label.
+  for each deal to #client-social with scheduled date/time label.
 
 Usage:
   python social_push.py              # full week (35 deals) -> post all to Slack
@@ -226,7 +226,7 @@ def _reel_make_header_layer(W, H):
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw  = ImageDraw.Draw(layer)
     f_brand = load_font(FONT_BOLD, 88)
-    brand   = "Seeitkeepit"
+    brand   = "client"
     bb = draw.textbbox((0, 0), brand, font=f_brand)
     draw.text(((W - (bb[2] - bb[0])) // 2, 60), brand, font=f_brand, fill=WHITE)
     f_sub = load_font(FONT_BOLD, 64)
