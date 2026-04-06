@@ -64,7 +64,7 @@ CATEGORY_LABELS = {
 # ---------------------------------------------------------------------------
 def format_deal_html(deal, is_amazon: bool = False) -> str:
     """
-    Format a single deal using the official SeeItKeepIt email card template.
+    Format a single deal using the official email card template.
     Regular deals: orange CTA button (#F06C2C)
     Amazon deals:  blue CTA button  (#21508F)
     """
@@ -101,7 +101,7 @@ def format_deal_html(deal, is_amazon: bool = False) -> str:
         f'margin:12px 0;overflow:hidden;font-family:Arial,sans-serif;">' 
         f'{img_block}' 
         f'<div style="width:100%;display:block;line-height:0;font-size:0;">' 
-        f'<img src="https://seeitkeepit.com/wp-content/uploads/2026/03/seeitkeepit-email-card-banner-4.png" ' 
+        f'<img src="https://client.com/wp-content/uploads/2026/03/client-email-card-banner-4.png" ' 
         f'alt="" style="width:100%;display:block;"></div>' 
         f'<div style="padding:16px 24px 20px;">' 
         f'<span style="display:inline-block;font-size:11px;font-weight:800;color:#ffffff;' 
